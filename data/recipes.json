@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ragi-porridge",
+    "title": "Ragi Porridge",
+    "image": {
+      "webp": "/images/ragi-porridge.webp",
+      "jpg": "/images/ragi-porridge.jpg"
+    },
+    "excerpt": "A warming finger millet porridge for breakfast.",
+    "content": "<p>Soak 1 cup ragi for 2 hours, cook with 3 cups water and a pinch of salt. Add jaggery or honey to taste. Garnish with nuts.</p>"
+  },
+  {
+    "id": "bajra-roti",
+    "title": "Bajra Roti",
+    "image": {
+      "webp": "/images/bajra-roti.webp",
+      "jpg": "/images/bajra-roti.jpg"
+    },
+    "excerpt": "Traditional pearl millet flatbreads.",
+    "content": "<p>Mix 2 cups bajra flour with hot water and knead into dough. Roll gently and cook on hot tava. Serve hot.</p>"
+  },
+  {
+    "id": "foxtail-upma",
+    "title": "Foxtail Millet Upma",
+    "image": {
+      "webp": "/images/foxtail-upma.webp",
+      "jpg": "/images/foxtail-upma.jpg"
+    },
+    "excerpt": "Savory upma made with foxtail millet.",
+    "content": "<p>Roast millet, prepare tempering with mustard seeds, curry leaves, add millet and 2.5 cups water, cook till fluffy.</p>"
+  }
+]

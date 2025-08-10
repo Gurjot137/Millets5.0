@@ -1,0 +1,167 @@
+[
+  {
+    "id": "kodo-millet",
+    "name": "Kodo Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/kodo-millet.webp",
+      "jpg": "/images/kodo-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Kodo millet — earthy-flavoured small grain, ideal for traditional dishes."
+  },
+  {
+    "id": "foxtail-millet",
+    "name": "Foxtail Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/foxtail-millet.webp",
+      "jpg": "/images/foxtail-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Foxtail millet — light, fluffy and perfect for upma and salads."
+  },
+  {
+    "id": "barnyard-millet",
+    "name": "Barnyard Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/finger-millet.webp",
+      "jpg": "/images/finger-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Barnyard millet — versatile and easy to cook."
+  },
+  {
+    "id": "little-millet",
+    "name": "Little Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/little-millet.webp",
+      "jpg": "/images/little-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Little millet — soft and easy to digest."
+  },
+  {
+    "id": "browntop-millet",
+    "name": "Browntop Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/pearl-millet.webp",
+      "jpg": "/images/pearl-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Browntop millet — robust and nutritious."
+  },
+  {
+    "id": "seed-kodo",
+    "name": "Kodo Millet Seeds (Farmers)",
+    "category": "Seeds",
+    "image": {
+      "webp": "/images/kodo-millet.webp",
+      "jpg": "/images/kodo-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Certified seeds for farmers."
+  },
+  {
+    "id": "seed-foxtail",
+    "name": "Foxtail Millet Seeds (Farmers)",
+    "category": "Seeds",
+    "image": {
+      "webp": "/images/foxtail-millet.webp",
+      "jpg": "/images/foxtail-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "High germination foxtail seeds."
+  },
+  {
+    "id": "millet-flour-kodo",
+    "name": "Kodo Millet Flour",
+    "category": "Flour",
+    "image": {
+      "webp": "/images/kodo-millet.webp",
+      "jpg": "/images/kodo-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Freshly stone-ground kodo millet flour."
+  },
+  {
+    "id": "oil-safflower",
+    "name": "Safflower Seed Oil",
+    "category": "Oils",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Cold-pressed safflower seed oil."
+  },
+  {
+    "id": "oil-niger",
+    "name": "Niger Seed Oil",
+    "category": "Oils",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Nutritious niger seed oil."
+  },
+  {
+    "id": "oil-peanut",
+    "name": "Groundnut / Peanut Oil",
+    "category": "Oils",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Traditional groundnut oil."
+  },
+  {
+    "id": "oil-coconut",
+    "name": "Coconut Oil",
+    "category": "Oils",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Cold-pressed coconut oil."
+  },
+  {
+    "id": "palm-jaggery",
+    "name": "Palm Jaggery (Powder)",
+    "category": "Others",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Unrefined palm jaggery in powder packing."
+  },
+  {
+    "id": "copper-plate-bottle",
+    "name": "Copper Plate (Bottle-sized)",
+    "category": "Others",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Copper plate (99.99%) — bottle sized for water purification."
+  },
+  {
+    "id": "copper-plate-pot",
+    "name": "Copper Plate (Pot-sized)",
+    "category": "Others",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Copper plate (99.99%) — pot sized."
+  }
+]
